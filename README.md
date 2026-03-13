@@ -11,6 +11,10 @@ Compute distances to nearby stars using parallax measurements from the
 
     make
 
+## Verify
+
+    make test
+
 ## Requirements
 
 - Python >= 3.10

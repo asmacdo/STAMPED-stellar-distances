@@ -8,6 +8,10 @@ raw/gaia_nearby.csv:
 output/distances.csv: raw/gaia_nearby.csv code/compute_distances.py
 	python3 code/compute_distances.py raw/gaia_nearby.csv output/distances.csv
 
+test: output/distances.csv
+	./test/fetch_reference_distances.sh
+	python3 test/verify_distances.py
+
 clean:
 	rm -f output/distances.csv
 
